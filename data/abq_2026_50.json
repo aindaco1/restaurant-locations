@@ -1,111 +1,453 @@
 [
   {
-    "name": "I Grill Korean BBQ & Hotpot LLC",
-    "address": "3700 ELLISON DR NW",
-    "date": "2026-11-24",
+    "name": "Albuquerque City Limits Restaurant",
+    "address": "3211 COORS BLVD SW, #F4",
+    "date": "2026-12-02",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "Albuquerque City Limits Restaurant",
+    "address": "3211 COORS BLVD SW, #F4",
+    "date": "2026-12-01",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "Birria Estilo Zacatecas (DBA LOS TACOS DEL REY)",
+    "address": "600 LOUISIANA BLVD SE, A",
+    "date": "2026-12-02",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Operations",
+        "observation": "Observed that the facility was operating with an expired permit. Birria Estilo Zacatecas (DBA LOS TACOS DEL REY) - 600 LOUISIANA BLVD SE, A - Approved Birria Estilo Zacatecas (DBA LOS TACOS DEL REY) - 600 LOUISIANA BLVD SE, A Food Establishment Class C Date: 12/02/2026 - #: CAC-Food-112327-2026 - Inspection Result: Approved Facility has been upgraded Approved status following the correction of the following violations during inspection by the Environmental Health Department. The facility has corrected: - Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking and Disposition (Person in in charge voluntarily discarded food items) Common Name-Working Containers (Chemicals were properly labeled) - Hand Drying Provision (Paper towels were replaced on site) - Valid Permit (PIC paid permit on site) Birria Estilo Zacatecas (DBA LOS TACOS DEL REY) - 600 LOUISIANA BLVD SE, A Food Establishment Class C Date: 12/02/2026 - #: RT-FOODEST-112166-2026 - Inspection Result: Conditional Approved"
+      },
+      {
+        "category": "Poisonous and Toxic/Chemical Substances",
+        "observation": "Observed working containers used for storing poisonous or toxic materials taken from bulk supplies not properly labeled or identified. Container Type: Spray bottle Alleged Material: Chemical cleaner"
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with no date marking indicators. Location: All cold holding units Food Items: Salsas, beans, menudo, aguas, sliced cheeses, cooked meats and multiple trays of prepared foods. Expiration Dates: Not listed"
+      },
+      {
+        "category": "Cooling",
+        "observation": "Observed TCS food items cooling in a method that does not facilitate the necessary rate of heat transfer to cool the food in an appropriate time frame. Location: Rear prep table Food Items: Cooked beans, birria and menudo Manner: Ambient air cooling"
+      },
+      {
+        "category": "Operation and Maintenance",
+        "observation": "Observed no approved method of hand drying at handwashing sink(s). Location: Kitchen and bathroom"
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": "Observed a food employee with an improper drink. Location: Over food prep area Type of Drink: Open glass bottle"
+      }
+    ]
+  },
+  {
+    "name": "Birria Estilo Zacatecas (DBA LOS TACOS DEL REY)",
+    "address": "600 LOUISIANA BLVD SE, A",
+    "date": "2026-12-02",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "Black Angus",
+    "address": "2290 WYOMING BLVD",
+    "date": "2026-12-04",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Plumbing",
+        "observation": "Observed floor drain underneath prep sink is not maintained in good repair or is not repaired by law. Observed floor drain underneath prep table found in disrepair by back up of sewage"
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": "Observed employee wearing unapproved jewelry while preparing food. Food Preparation Activity: Preparing food items Inappropriate Jewelry Observed: Watch Observed a food employee with an improper drink. Location: Stainless steel shelving Type of Drink: Twist top Gatorade bottle"
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": "Observed multiple areas of concern damaged employee restrooms, holes in walls, damaged flooring, damaged celling, constructed of multiple items. Black Angus - 2290 WYOMING BLVD Food Establishment Class B Date: 12/04/2026 - #: COM-FOODES-113305-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Imminent Health Hazard",
+        "observation": "- Observed severe back up of sewage in two floor drains inside bar production area."
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed chlorine solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: Automatic dish machine Concentration: Zero parts per million Temperature: 89 \u00b0F"
+      }
+    ]
+  },
+  {
+    "name": "CINNAMON SUGAR & SPICE CAFE",
+    "address": "5809 JUAN TABO BLVD NE, A",
+    "date": "2026-12-02",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Pooled Eggs",
+        "observation": "Observed pooled eggs in the food establishment that were not being combined for a customer\u2019s order or for a batter. Location: Cook's Line Number of eggs combined: 30"
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food held within the establishment exceeding the seven (7) day limit. Location: Walk-in Food Items: Taco Meat, Beans, Green Chile sauce, Expiration Dates: 11/26/2026, 11/29/2026"
+      },
+      {
+        "category": "Cooling",
+        "observation": "Observed cooling TCS food items fail to reach seventy (70) \u00b0F within two (2) hour period. Location: Walk-in Food Items: Ground Taco Beef Temperature: 127\u00b0F Time transpired: 2.5 hours"
+      },
+      {
+        "category": "Lighting",
+        "observation": "Observed inadequate amount of lighting. Location: Walk-in cooler Manner: Inadequate lighting, not enough to see soil and dirt buildup."
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": "Observed employee wearing unapproved jewelry while preparing food. Food Preparation Activity: Inappropriate Jewelry Observed a food employee without proper hair restraints. Location: Cook Line Activity: Cooks without hair restraints"
+      },
+      {
+        "category": "Storage",
+        "observation": "Observed equipment was not air dried and was wet stacked. Location: Dish Station Equipment Type: Food Pan Manner: Wet Stacked"
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": "Observed the following areas of the facility in disrepair. Observed Coving in linen area in disrepair by coving peeled from wall"
+      },
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: ALL TCS Food Activity of the Food: Cooling, hot holding, Cold Holding"
+      }
+    ]
+  },
+  {
+    "name": "CINNAMON SUGAR & SPICE CAFE",
+    "address": "5809 JUAN TABO BLVD NE, A",
+    "date": "2026-12-02",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "DAMACIOS BAR AND TAPAS",
+    "address": "722 CENTRAL AVE SW",
+    "date": "2026-12-03",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "DUGGANS COFFEE LLC",
+    "address": "2227 LEAD AVE SE, F",
+    "date": "2026-12-03",
+    "outcome": "failed",
+    "operational_status": "Closed",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "DUGGANS COFFEE LLC",
+    "address": "2227 LEAD AVE SE, F",
+    "date": "2026-12-03",
+    "outcome": "closed",
+    "operational_status": "Closed",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "EDIBLE ARRANGEMENTS",
+    "address": "4770 MONTGOMERY BLVD NE, B-121",
+    "date": "2026-12-04",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Physical Facilities, Cleaning",
+        "observation": "Observed food debris build up and debris accumulation on the kitchen floors and also on the floors in the barista bar."
+      },
+      {
+        "category": "Surface Not Clean",
+        "observation": "Observed nonfood contact surface with the buildup of soil residues. The surface was located on kitchen equipment such as reach in coolers, stove, 3 compartment sink and storage shelving. The condition of the surface was soiled with grease, grime and food debris."
+      },
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: All hot and cold held food items Activity of the Food: Stored, thawed, cooled\u25a1 EDIBLE ARRANGEMENTS - 4770 MONTGOMERY BLVD NE, B-121 - Closure Re-Inspection Required EDIBLE ARRANGEMENTS - 4770 MONTGOMERY BLVD NE, B-121 Retail Food Establishment Class 5 Date: 12/04/2026 - #: RT-RET-112284-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Training Records",
+        "observation": "Observed that food employees were not in possession of a food handler card or had been trained in another approved food safety course."
+      },
+      {
+        "category": "Functionality and Accuracy",
+        "observation": "Observed in a mechanically refrigerated food storage unit the temperature measuring device was not placed in the warmest part of the unit. Equipment Location: Reach in freezers and walk in refrigerator Thermometer Location: None available"
+      },
+      {
+        "category": "Plumbing",
+        "observation": "Observed an inadequate air gap at underneath three compartment sinks."
+      },
+      {
+        "category": "Single-Service",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "EINSTEIN AND NOAH CORP",
+    "address": "5010 CUTLER AVE NE, B",
+    "date": "2026-12-03",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Operations",
+        "observation": "Observed that the facility is operating without a permit."
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed food service establishment utilizing Simix SMX-2200-5 as a food contact surface sanitizer. Food- contact surfaces are not being sanitized with an approved chemical solution at a verified bactericidal concentration. Chemical sanitizers and antimicrobials applied to food contact surfaces must meet EPA requirements under 40 CFR 180.940 Simix is an alkaline cleaner/degreaser without EPA food-contact sanitizer registration."
+      },
+      {
+        "category": "Designated Areas",
+        "observation": "Observed facility did not provide a designated area for employees to store, food and drinks. Employee food items stored inside reach in freezer with facility food items. Employee food stored was not frozen as it had just been placed inside freezers."
+      },
+      {
+        "category": "Operation and Maintenance",
+        "observation": "Observed no handwashing cleanser available at handwashing sink(s). Location: Men's restroom Observed no approved method of hand drying at handwashing sink(s). Location: Men's restroom"
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": "Observed a food employee without proper hair restraints. Location: Food preparation area Activity: Preparing food EINSTEIN AND NOAH CORP - 5010 CUTLER AVE NE, B \u2013 Conditional Approved EINSTEIN AND NOAH CORP - 5010 CUTLER AVE NE, B Food Establishment Class C Date: 12/03/2026 - #: CAC-Food-112548-2026 - Inspection Result: Conditional Approved Corrective Action Compliance. Inspection resulted in an Unsatisfactory status. No orange sticker (Unsatisfactory) was placed on facility due to PIC correcting two violations on site brining score back up to a Conditional Approved status. PIC was instructed to send photo documentation of corrections and repairs for observed violations to contact information provided on business card within five business days. PIC was issued a Corrective Action Compliance report for violations corrected on site. CHPD inspector advised PIC that her and all employees are required to attend a food safety course with our department. PIC was provided with contact information to schedule food safety course with M Pittman. Violations corrected: 1. Cold holding: Time/Temperature Control for Safety Food, Cold Holding 2. Poisonous and Toxic/Chemical Substances: Common Name-Working Containers EINSTEIN AND NOAH CORP - 5010 CUTLER AVE NE, B Food Establishment Class C Date: 12/03/2026 - #: RT-FOODEST-112499-2026 - Inspection Result: Unsatisfactory Re-Inspection required"
+      }
+    ]
+  },
+  {
+    "name": "EINSTEIN AND NOAH CORP",
+    "address": "5010 CUTLER AVE NE, B",
+    "date": "2026-12-03",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "JCL INC DBA LOUIES PUB & GRILL REST",
+    "address": "5603 MENAUL BLVD NE",
+    "date": "2026-12-03",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: Frozen food items Activity of the Food: Stored Food Establishments shall calibrate measuring equipment in accordance with the manufacturer recommendations and shall maintain adequate and contemporaneous calibration logs for calibration of equipment. Observed the food establishment does not have calibration logs for temperature measuring devices. JCL INC DBA LOUIES PUB & GRILL REST - 5603 MENAUL BLVD NE Food Establishment Class C Date: 11/30/2026 - #: CAC-Food-111515-2026 - Inspection Result: Unsatisfactory Re-Inspection required - Time/Temperature Control for Safety Food, Cold Holding PIC voluntarily discarded food items above 41 \u00b0F - Sanitizers, Criteria-Chemicals PIC remixed chlorine sanitizer with demonstration from inspector tested at 100 parts per million. - Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking and Disposition PIC voluntarily discarded food items with no date marking - Time/Temperature Control for Safety Food, Hot Holding PIC voluntarily discarded food items. - Valid Permit PIC paid permit. JCL INC DBA LOUIES PUB & GRILL REST - 5603 MENAUL BLVD NE Food Establishment Class C Date: 11/30/2026 - #: COM-FOODES-110224-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed equipment food-contact surface with the buildup of soil residues. Equipment Type: Ice machine and soda nozzle storage in bar area Location: Inside main kitchen Condition of the Location: Substantial debris build up on deflector, ice dispensing area, and soda nozzle holding equipment."
+      },
+      {
+        "category": "Pest Control",
+        "observation": "Observed pests allowed to accumulate. Location: Underneath cold holding unit Pest Type: Cockroach Pest Condition: dead Number of Pests Present: 13"
+      },
+      {
+        "category": "Hot Holding & Reheating",
+        "observation": "Observed time/temperature control for safety food not hot held at 135\u00b0F or above. Food Item and Temperature: Cooked pinto beans 81 \u00b0F, cooked ground beef 62 \u00b0F, cooked red chile sauce 73 \u00b0F, cooked green chile sauce 61 \u00b0F, Cooked diced chicken 58 \u00b0F, nacho cheese sauce 102 \u00b0F. Observed time/temperature control for safety food reheated in microwave incorrectly for hot holding. Food Item: Red chile sauce, green chile sauce, pinto beans, cooked ground beef Food Temperature: 58 \u00b0F to 102 \u00b0F Method: PIC microwaved to heat but did not reach correct temperature as stated by employee"
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food commercially prepared opened in the facility with no date marking indicators. Location: Standing cold holding unit Food Items: Sliced cheeses, ranch dressing, honey mustard dressing Expiration Dates: None observed"
+      }
+    ]
+  },
+  {
+    "name": "JCL INC DBA LOUIES PUB & GRILL REST",
+    "address": "5603 MENAUL BLVD NE",
+    "date": "2026-11-30",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "JCL INC DBA LOUIES PUB & GRILL REST",
+    "address": "5603 MENAUL BLVD NE",
+    "date": "2026-11-30",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "LA PETITE ACADEMY INC.",
+    "address": "5212 HOMESTEAD RD NE",
+    "date": "2026-12-03",
     "outcome": "failed",
     "operational_status": "Open",
     "city": "Albuquerque",
     "county": "Bernalillo",
     "violations": [
       {
-        "category": "Result of a Complaint",
-        "observation": ""
-      },
-      {
-        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
-        "observation": "Observed chlorine solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: Dish washer Concentration: 0 PPM Temperature: 125\u00b0F."
-      },
-      {
-        "category": "Date Marking and Disposition",
-        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with no date marking indicators. Location: Walk in cooler Food Items:3 units of Fresh Salsas Made yesterdays Expiration Dates: no date marking indicators as to when the Salsas were prepared."
-      },
-      {
-        "category": "Plumbing",
-        "observation": "Observed Front hand wash station, Front drain is not maintained in good repair or is not repaired by law. Observed Hot water and cold-water vale at hand wash station leaking badly at the hot and cold-water valves, front drain has bricks to hold drain guard in place to keep guard level and also missing the drain screen."
-      },
-      {
-        "category": "Physical Facilities",
-        "observation": "Observed doors to the outside that are not tight fitting, light can be seen at the edges front entry door and receiving doors. along Mice dropping around bot entry areas."
-      }
-    ]
-  },
-  {
-    "name": "MCDONALDS",
-    "address": "8601 CENTRAL AVE NE",
-    "date": "2026-11-24",
-    "outcome": "approved",
-    "operational_status": "Open",
-    "city": "Albuquerque",
-    "county": "Bernalillo",
-    "violations": [
-      {
-        "category": "Result of a Complaint",
-        "observation": ""
-      },
-      {
-        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
-        "observation": "Observed equipment food-contact surface with the buildup of soil residues. Equipment Type: Ice machines Location: Ice machine in back of facility next to three compartment sink and in drive thru area next to exit door Condition of the Location: Debris build up"
-      },
-      {
-        "category": "Plumbing",
-        "observation": "Observed spray nozzle at three compartment sink is not maintained in good repair or is not repaired by law. Observed spray nozzle at three compartment sinks found in disrepair by leaking a nozzle base unable to shut off when not in use."
-      },
-      {
-        "category": "Operation and Maintenance",
-        "observation": "Observed no handwashing cleanser available at handwashing sink(s). Location: Hand washing sink in front of ice machine in drive thru line Observed no approved method of hand drying at handwashing sink(s). Location: Hand washing sink in drive thru line in front of ice machine"
-      }
-    ]
-  },
-  {
-    "name": "MCDONALDS",
-    "address": "8601 CENTRAL AVE NE",
-    "date": "2026-11-24",
-    "outcome": "conditional",
-    "operational_status": "Open",
-    "city": "Albuquerque",
-    "county": "Bernalillo",
-    "violations": []
-  },
-  {
-    "name": "MILESTONE MONTESSORI",
-    "address": "8022 CHICO RD NE",
-    "date": "2026-11-23",
-    "outcome": "approved",
-    "operational_status": "Open",
-    "city": "Albuquerque",
-    "county": "Bernalillo",
-    "violations": [
-      {
-        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
-        "observation": "Observed quaternary ammonium compound solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: Three compartment sink Concentration: 200 parts per million Temperature: 65\u00b0F"
-      },
-      {
         "category": "Training Records",
         "observation": "Observed that the food establishment does not have a certified food protection manager on staff."
       },
       {
-        "category": "Records",
-        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: Raw meats, dairy products Activity of the Food: Stored, received Food Establishments shall calibrate measuring equipment in accordance with the manufacturer recommendations and shall maintain adequate and contemporaneous calibration logs for calibration of equipment. Observed the food establishment does not have calibration logs for temperature measuring devices. NM Food Group Inc DBA Oak and Fire - 905 Yale Blvd SE BLVD SE - Conditional Approved NM Food Group Inc DBA Oak and Fire - 905 Yale Blvd SE BLVD SE Food Establishment Class C Date: 11/24/2026 - #: COM-FOODES-110516-2026 - Inspection Result: Conditional Approved"
+        "category": "Storage",
+        "observation": "Observed packaged food improperly stored in contact with ice. The packaging of the food was not sufficient to prevent the entry of water or the dripping of condensation on to the foods surface. Location: Freezer Food Item: Ice cream Food Packaging: In container without lid under ice from unit. LA PETITE ACADEMY INC. - 5212 HOMESTEAD RD NE \u2013 Unsatisfactory Re-Inspection Required LA PETITE ACADEMY INC. - 5212 HOMESTEAD RD NE Food Establishment Class C Date: 12/03/2026 - #: CAC-Food-112605-2026 - Inspection Result: Unsatisfactory Re-Inspection required - Manual and Mechanical Warewashing Equipment, Chemical Sanitization- Temperature, pH, Concentration and Hardness PIC added sanitizer to operations and was in compliance. - Equipment, Food-Contact Surfaces and Utensils - Clean to Sight and Touch PIC removed dirty utensils and placed in three compartment sink to wash and sanitize. - Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking and Disposition PIC voluntarily discarded food items with no date marking. - Common Name-Working Containers PIC labeled sanitizer bucket. - Time/Temperature Control for Safety Food, Hot Holding Employee reheated chicken. - Temperature Logs PIC completed temperature logs LA PETITE ACADEMY INC. - 5212 HOMESTEAD RD NE Food Establishment Class C Date: 12/03/2026 - #: RT-FOODEST-112506-2026 - Inspection Result: Closure Re-Inspection Required"
       },
       {
-        "category": "Result of a Complaint",
-        "observation": ""
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "- Observed chemical solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Type of Sanitizer: Quaternary ammonium Location: Yellow bucket Concentration: 200 parts per million Temperature: 77 \u00b0F Observed no quaternary ammonium compound solution utilized to sanitize food contact surfaces to adequately achieve sanitization. Location: Kitchen while in operations. No quaternary ammonium compound was prepared prior to operations inside kitchen. Employee began mixing during inspection. Observed utensil food-contact surface with the buildup of soil residues. Utensil Type: Spoon and plastic beverage cup Location: Inside cabinets and drawers Condition of the Location: Utensils stored away with food debris buildup."
+      },
+      {
+        "category": "Poisonous and Toxic/Chemical Substances",
+        "observation": "Observed working containers used for storing poisonous or toxic materials taken from bulk supplies not properly labeled or identified. Container Type: Yellow bucket Alleged Material: Employee mixed quaternary ammonium sanitizer inside bucket."
       },
       {
         "category": "Pest Control",
-        "observation": "Observed bait stations that were not covered or tamper resistant. Location: throughout kitchen, service and storage areas Condition: facility had numerous bait blocks spread throughout the facility on the ground not in any stations, including 4 bait blocks on the ground between the walk-in cooler and walk in freezer"
+        "observation": "Observed pests in the facility with no control methods in place. Location: Inside kitchen Pest Type: Flies (Fruit Flies) Pest Condition: living and dead"
       },
       {
         "category": "Hot Holding & Reheating",
-        "observation": "Observed time/temperature control for safety food not hot held at 135\u00b0F or above. Food Item: Brisket 63*, Turkey Leg 76*"
+        "observation": ""
       }
     ]
   },
   {
-    "name": "MILESTONE MONTESSORI",
-    "address": "8022 CHICO RD NE",
-    "date": "2026-11-24",
+    "name": "LA PETITE ACADEMY INC.",
+    "address": "5212 HOMESTEAD RD NE",
+    "date": "2026-12-03",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "LOBO TACO",
+    "address": "4520 4th ST NW",
+    "date": "2026-12-03",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: Dairy products, cooked meats Activity of the Food: Stored and received Food Establishments shall calibrate measuring equipment in accordance with the manufacturer recommendations and shall maintain adequate and contemporaneous calibration logs for calibration of equipment. Observed the food establishment does not have calibration logs for temperature measuring devices. LOBO TACO - 4520 4th ST NW - Conditional Approved LOBO TACO - 4520 4th ST NW Food Establishment Class C Date: 12/03/2026 - #: RT-FOODEST-112562-2026 - Inspection Result: Conditional Approved"
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed utensil food-contact surface with the build-up of soil residues. Utensil Type: Cutting knife Location: Stored on East wall near Stove/Oven Condition of the Location: knife was soiled and stored on a knife rack not in use. Observed interior of the ice machine chute and ceiling with substantial black soil residue at the time of inspection."
+      },
+      {
+        "category": "Air Drying",
+        "observation": "Observed wiping cloths improperly air drying in food service establishment. Location: air drying board. Manner: stored out of sanitizer on the air-drying board."
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with no date marking indicators. Location: Prep top refrigerator and reach in refrigerator. Food Items: Chopped Tomatoes- no Dates, two bags of sliced onions dated 11/25/26."
+      },
+      {
+        "category": "Training Records",
+        "observation": "Observed that the food establishment does not have a certified food protection manager on staff. Observed two employees without the required food handler's cards at the time of inspection."
+      },
+      {
+        "category": "Food Identification, Safe, Unadulterated and Honestly Presented",
+        "observation": "Observed food that is not readily and unmistakably recognized removed from original packaging without proper labeling or identification. Working Container of Food: Bulk Sugar and crushed Chili Peppers. Location: shelf no labeled with the common name."
+      },
+      {
+        "category": "Testing Devices",
+        "observation": "Observed expired testing kit or other device to measure the concentration of chemical sanitizing solution. expired on 2/01/2026."
+      },
+      {
+        "category": "Designated Areas",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "LUCKY WOK",
+    "address": "4501 4TH ST NW, I",
+    "date": "2026-12-04",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Storage",
+        "observation": "Observed utensils during a pause in use stored incorrectly. Utensil was not stored on a clean and sanitized portion of the equipment. Utensil Type: Sample cup. sugar scoop. Location: Container of Chili peppers. Condition of the Location: Sample cup was stored in the crushed chili peppers but when used as a scoop comes in bare hand contact. Observed scoop stored in a bucket of sugar handle was touching the sugar which come in contact with bear hands."
+      },
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: TCS food such as El Pastor, Huevos Rancheros, Barbacoa, Chorizo, Chicken, Asada Rice Consomm\u00e9. no temperature logs cold holding, hot holding, cooling or calibration logs. LUCKY WOK - 4501 4TH ST NW, I - Conditional Approved LUCKY WOK - 4501 4TH ST NW, I Food Establishment Class C Date: 12/04/2026 - #: RT-FOODEST-113169-2026 - Inspection Result: Conditional Approved"
+      },
+      {
+        "category": "Pooled Eggs",
+        "observation": "Observed pooled eggs in the food establishment that were not being combined for a customer\u2019s order or for a batter. Location: Working cart. Number of eggs combined:15 cracked shell eggs."
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with no date marking indicators. Location: Reach in refrigerator. Food Items: Hoisin sauce, Tempura sauce, Sliced Lemons, no sed by dates"
+      },
+      {
+        "category": "Ventilation and Hood Systems",
+        "observation": "Observed interior intake and exhaust air ducts with debris buildup. Location: Grill Hoods"
+      },
+      {
+        "category": "Warewashing Temperature and Concentration",
+        "observation": "Observed chemical sanitizer concentration exceeding the maximum level permitted. Type of Sanitizer: Chlorine sanitizer. Location: Kitchen wiping cloth. Concentration: tested over 200 PPM"
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "SAINT PIUS X HIGH SCHOOL",
+    "address": "5301 ST JOSEPH DR NW",
+    "date": "2026-12-01",
     "outcome": "conditional",
     "operational_status": "Open",
     "city": "Albuquerque",
@@ -113,40 +455,113 @@
     "violations": []
   },
   {
-    "name": "POPEYES CHILDRENS ACADEMY LLC",
-    "address": "1303 4TH ST SW",
-    "date": "2026-11-24",
-    "outcome": "conditional",
+    "name": "TAKO TEN",
+    "address": "12501 CANDELARIA RD NE, B",
+    "date": "2026-12-02",
+    "outcome": "approved",
     "operational_status": "Open",
     "city": "Albuquerque",
     "county": "Bernalillo",
     "violations": [
       {
-        "category": "Physical Facilities, Construction and Repair",
-        "observation": "Observed Quarry tile is not easily cleanable. The surface was made out of Quarry. walk in cooler and front area with cracked tiles. POPEYES CHILDRENS ACADEMY LLC - 1303 4TH ST SW - Conditional Approved POPEYES CHILDRENS ACADEMY LLC - 1303 4TH ST SW Food Establishment Class C Date: 11/24/2026 - #: RT-FOODEST-109972-2025 - Inspection Result: Conditional Approved"
-      },
-      {
         "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
-        "observation": "Observed quaternary ammonium compound solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: kitchen area Concentration: 0ppm Temperature: 78 pic remade quaternary sanitation and tested at 200ppm at 90 degrees"
+        "observation": "Observed quaternary ammonium compound solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: Red sanitizer bucket and three compartment sink Concentration: 300 parts per million Temperature: 62 \u00b0F"
       },
       {
-        "category": "Training Records",
-        "observation": "Observed that the food establishment does not have a certified food protection manager on staff. Observed that food employees were not in possession of a food handler card or had been trained in another approved food safety course."
+        "category": "Plumbing",
+        "observation": "Observed an inadequate air gap underneath three compartment sink."
       },
       {
-        "category": "Food Identification, Safe, Unadulterated and Honestly Presented",
-        "observation": "Observed food that is not readily and unmistakably recognized removed from original packaging without proper labeling or identification. Working Container of Food: cereal and pretzels in containers with no common food name to identify food Location: dry good storage area"
+        "category": "Personal Cleanliness",
+        "observation": "Observed employee wearing unapproved jewelry while preparing food. Food Preparation Activity: Preparing sushi Inappropriate Jewelry Observed: Watch Observed a food employee without proper hair restraints. Location: Main line sushi preparation area Activity: Preparing sushi TAKO TEN - 12501 CANDELARIA RD NE, B - Approved TAKO TEN - 12501 CANDELARIA RD NE, B Food Establishment Class C Date: 12/02/2026 - #: CAC-Food-112366-2026 - Inspection Result: Approved Facility corrected the following violations to go from Conditional Approval (Yellow) to Approved (Green) Cooling - Facility discarded food items and will use 6-hour cooling schedule going forward Common Name-Working Containers- Facility labeled chemical containers TAKO TEN - 12501 CANDELARIA RD NE, B Food Establishment Class C Date: 12/02/2026 - #: RT-FOODEST-112311-2026 - Inspection Result: Conditional Approved"
       },
       {
-        "category": "Testing Devices",
-        "observation": "Observed food temperature measuring devices were not provided or readily accessible for the measuring of thin foods."
+        "category": "Poisonous and Toxic/Chemical Substances",
+        "observation": "Observed working containers used for storing poisonous or toxic materials taken from bulk supplies not properly labeled or identified. Container Type: Squirt Bottle Alleged Material: Glass cleaner"
+      },
+      {
+        "category": "Cooling",
+        "observation": "Observed cooling TCS food items fail to reach seventy (70) \u00b0F within two (2) hour period. Location: Fryer rack Food Items: Chicken strips, fried squash Temperature: 89 degrees Time transpired: Unknown"
+      },
+      {
+        "category": "Toilet Facilities",
+        "observation": "Observed toilet room is not equipped with a tight-fitting self-closing door; or the door is propped open."
+      },
+      {
+        "category": "Hands Clean & Properly Washed",
+        "observation": ""
       }
     ]
   },
   {
-    "name": "SUBWAY",
-    "address": "4801 MONTANO RD NW, B4",
-    "date": "2026-11-25",
+    "name": "TAKO TEN",
+    "address": "12501 CANDELARIA RD NE, B",
+    "date": "2026-12-02",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "Talin Enterprises Inc",
+    "address": "88 LOUISIANA BLVD SE",
+    "date": "2026-11-30",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Consumer Advisories",
+        "observation": "Observed no written notification of the presence of major food allergens for unpackaged food served or sold to consumers."
+      },
+      {
+        "category": "Storage",
+        "observation": "Observed utensils during a pause in use stored incorrectly. Utensil was stored in food with their handle not above the top of the food and the container. Utensil Type: Portion Scoop Location: Food Storage bins Condition of the Location: Handle of food stored in bin"
+      },
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: All TCS Food Activity of the Food: Stored, Thawed, Cooled Talin Enterprises Inc - 88 LOUISIANA BLVD SE - Approved Talin Enterprises Inc - 88 LOUISIANA BLVD SE Retail Food Establishment Class 4 Date: 11/30/2026 - #: RT-RET-111472-2026 - Inspection Result: Approved"
+      },
+      {
+        "category": "Maintenance",
+        "observation": "Observed items on the premises of the food establishment that is no longer used or is non-functional. Location: Items list: Tools, broken display cases, shelving, unused kitchen equipment, unused or damaged scales, bottles, bags, drinks. Condition of the items: Broken, non-functional, dirty"
+      },
+      {
+        "category": "Testing Devices",
+        "observation": "Observed ambient food temperature measuring devices were not provided or readily accessible in all cold holding units."
+      },
+      {
+        "category": "Maintenance",
+        "observation": "Observed items on the premises of the food establishment that is no longer used or is non-functional. Location: Items list: Tools, broken display cases, stereos, unused kitchen equipment, cords, unused or damaged scales, bottles, bags, tape, drinks, gloves, hats, tickets, mixers. Condition of the items: Broken, non-functional, dirty"
+      },
+      {
+        "category": "Plumbing",
+        "observation": "Observed 3 compartment sink faucet is not maintained in good repair or is not repaired by law. Observed faucet found in disrepair by having a mechanical piece of the faucet missing causing water to rush out of opening. Also observed missing dome covers or strainer baskets inside floor drains. Observed an inadequate air gap at 3 multiple sinks inside the meat cutting room."
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed equipment food-contact surface with the buildup of soil residues. Equipment Type: Commercial meat slicer and meat cutter and utensils for machinery. Location: Meat cold room Condition of the Location: Soiled with bloody meat residue and debris accumulation"
+      },
+      {
+        "category": "Designated Areas",
+        "observation": "Observed facility did not provide a designated area for employees to eat, drink, or use tobacco products."
+      },
+      {
+        "category": "Operation and Maintenance",
+        "observation": "Observed handwashing sink(s) was observed blocked or inaccessible. Location: Meat packaging room and service area Manner: Blocked with u-boat and storage containers. Also observed cleaning utensils stored inside sink basins. Talin Enterprises Inc - 88 LOUISIANA BLVD SE Retail Food Establishment Class 4 Date: 11/30/2026 - #: COM-RET-111438-2026 - Inspection Result: Conditional Approved"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "Talin Enterprises Inc",
+    "address": "88 LOUISIANA BLVD SE",
+    "date": "2026-11-30",
     "outcome": "conditional",
     "operational_status": "Open",
     "city": "Albuquerque",
@@ -156,9 +571,9 @@
   {
     "name": "YASMINES EXPRESS (SHAWARMA EXPRESS)",
     "address": "6600 MENAUL BLVD NE",
-    "date": "2026-11-24",
-    "outcome": "closed",
-    "operational_status": "Closed",
+    "date": "2026-11-30",
+    "outcome": "failed",
+    "operational_status": "Open",
     "city": "Albuquerque",
     "county": "Bernalillo",
     "violations": []
