@@ -1,0 +1,404 @@
+[
+  {
+    "name": "BARBACOA EL PRIMO LLC",
+    "address": "1300 SAN MATEO BLVD SE",
+    "date": "2026-12-07",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Training Records",
+        "observation": "Observed that food employees were not in possession of a food handler card or had been trained in another approved food safety course."
+      },
+      {
+        "category": "Operation and Maintenance",
+        "observation": "Observed no approved method of hand drying at handwashing sink(s). Location: kitchen area"
+      },
+      {
+        "category": "Physical Facilities, Cleaning",
+        "observation": "Observed buildup and debris on the floors ceiling in the kitchen area."
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": "Observed hole in wall by order window and missing floor tiles BARBACOA EL PRIMO LLC - 1300 SAN MATEO BLVD SE - Conditional Approved BARBACOA EL PRIMO LLC - 1300 SAN MATEO BLVD SE Food Establishment Class C Date: 12/07/2026 - #: RT-FOODEST-113592-2026 - Inspection Result: Conditional Approved"
+      },
+      {
+        "category": "Plumbing",
+        "observation": "Observed 3 compartment sink faucet and spray nozzle are not maintained in good repair or are not repaired by law. Observed faucet and spray nozzle found in disrepair by having a leak that needs to be repaired."
+      },
+      {
+        "category": "Cold Holding",
+        "observation": "Observed food items in cold holding unit measuring above 41\u00b0F. Location: Prep line and walk in Food Items: Red salsa (46\u00b0F), diced tomatoes (46\u00b0F), sliced cheese (49\u00b0F), chile relleno (45\u00b0F)."
+      },
+      {
+        "category": "Operations",
+        "observation": "Observed that the facility was operating with an expired permit."
+      },
+      {
+        "category": "Records",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "Cracker Barrel Old Country Store",
+    "address": "5700 REDLANDS RD NW",
+    "date": "2026-12-09",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "FILIBERTOS",
+    "address": "5201 4TH ST NW",
+    "date": "2026-12-11",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Physical Facilities",
+        "observation": "Observed doors to the outside that are not tight fitting, light can be seen at the edges."
+      },
+      {
+        "category": "Consumer Advisories",
+        "observation": "Observed no written notification of the presence of major food allergens for unpackaged food served or sold to consumers."
+      },
+      {
+        "category": "Storage",
+        "observation": "Observed utensils with use for non-time/temperature controlled for safety food during a pause in use stored incorrectly. Utensil was stored in food with their handle not above the top of the food. Utensil Type: Spoon Location: Reach-in cooler Condition of the Location: Spoon was stored inside butter tub with handle touching butter"
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": "Observed the following areas of the facility in disrepair. Observed Hole in wall in disrepair by Hole going from kitchen into server pass FILIBERTOS - 5201 4TH ST NW - Unsatisfactory Re-Inspection Required FILIBERTOS - 5201 4TH ST NW Food Establishment Class C Date: 12/11/2026 - #: CAC-Food-115163-2026 - Inspection Result: Unsatisfactory Re-Inspection required Time temperature control for food safety- corrected by cooling down red and green salsas and other TCS food items. Toxic substance- raid spray removed from premises. Food storage- Taco shells and Corn chips covered to prevent contamination. FILIBERTOS - 5201 4TH ST NW Food Establishment Class C Date: 12/11/2026 - #: COM-FOODES-115006-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Poisonous and Toxic/Chemical Substances",
+        "observation": "Observed unapproved Toxic insect spray raid used in facility. observed on front on a food counter next to food."
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with expired date marking indicators. Location: Walk in cooler. Food Items: Chorizo- 9/2/2026, beef Caldo no used by dates, or expired. Shredded cooked beef starts date 12/01, Shredded chicken 12/2"
+      },
+      {
+        "category": "Cooling",
+        "observation": ""
+      },
+      {
+        "category": "Training Records",
+        "observation": "Observed that the food establishment does not have a certified food protection manager on staff."
+      },
+      {
+        "category": "Cold Holding",
+        "observation": "Observed food items in cold holding unit measuring above 41\u00b0F. Location: Front area in an ice bath. Food Items Red and green salsa. Temperature: Green salsa 56\u00b0F, Red Salsa, 53\u00b0F."
+      },
+      {
+        "category": "Storage",
+        "observation": "Observed food stored improperly under a miscellaneous source of contamination. Location: Underneath a steam table. Food Item: observed ready to eat corn chips and Taco shells in tubs not covered at the time of inspection."
+      },
+      {
+        "category": "Designated Areas",
+        "observation": "Observed facility did not provide lockers or other suitable facilities for storage of employees clothing or other personal belongings. Employees Jacket stored on top of a freezer in the cooking area"
+      },
+      {
+        "category": "Warewashing Temperature and Concentration",
+        "observation": "Observed chemical sanitizer concentration exceeding the maximum level permitted. Type of Sanitizer: Chlorine sanitizer. Location: 3 wiping containers. Concentration: all three tested above 200 PPM temperatures were 80- 89\u00b0F."
+      },
+      {
+        "category": "Personal Cleanliness",
+        "observation": "Observed a food employee without proper hair restraints. Location: Kitchen prep area and cooking area. Activity: Employee cooking and cutting meats without the required beard restraint."
+      },
+      {
+        "category": "Hands Clean & Properly Washed",
+        "observation": ""
+      },
+      {
+        "category": "Pest Control",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "FILIBERTOS",
+    "address": "5201 4TH ST NW",
+    "date": "2026-12-11",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "FILIBERTOS MEXICAN FOOD",
+    "address": "4011 CENTRAL AVE NW",
+    "date": "2026-12-11",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "Gaia's Kava Root",
+    "address": "2122 Central AVE SE",
+    "date": "2026-12-08",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed equipment food-contact surface with the buildup of soil residues. Equipment Type: Ice machine Location: Next to three compartment sink Condition of the Location: Debris buildup on ice dispensing area. Gaia's Kava Root - 2122 Central AVE SE \u2013 Conditional Approved Gaia's Kava Root - 2122 Central AVE SE Food Establishment Class B Date: 12/08/2026 - #: CAC-Food-114022-2026 - Inspection Result: Conditional Approved Facility has corrected the following violations in front of the Environmental health department at the time of the inspection. As a result, facility is being upgraded to conditional approved status. Facility has corrected the following: - Manual and Mechanical Warewashing Equipment, Chemical Sanitization Temperature, pH, Concentration and Hardness (Chlorine sanitizer solution was prepared and measured 100 PPM) - Handwashing Cleanser, Availability (Handwashing soap was refilled) - Hand Drying Provision (Paper towel were refilled) Gaia's Kava Root - 2122 Central AVE SE Food Establishment Class B Date: 12/08/2026 - #: COM-FOODES-113990-2026 - Inspection Result: Unsatisfactory Re-Inspection required"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Pest Control",
+        "observation": "Observed droppings allowed to accumulate. Location: Utility mop closet Pest Type: Rodent Number of Pests Present: 4"
+      },
+      {
+        "category": "Plumbing",
+        "observation": "Observed bar 3 compartment sink faucet is not maintained in good repair or is not repaired by law. Observed sink faucet found in disrepair by significant leak when in operation. Observed an inadequate air gap at several locations located throughout the facility."
+      },
+      {
+        "category": "Installation",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "Gaia's Kava Root",
+    "address": "2122 Central AVE SE",
+    "date": "2026-12-08",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "MARIOS PIZZA",
+    "address": "2401 SAN PEDRO DR NE",
+    "date": "2026-12-08",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "MARIOS PIZZA",
+    "address": "2401 SAN PEDRO DR NE",
+    "date": "2026-12-08",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "PAPA FELIPES",
+    "address": "9800 MENAUL BLVD NE",
+    "date": "2026-12-08",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Storage",
+        "observation": "Observed utensils during a pause in use stored incorrectly. Utensil was not stored on a clean and sanitized portion of the equipment. Utensil Type: Ice scoop and spoons Location: what was the location of the violation. Front bulk food containers. Condition of the Location: scoops and spoons were stored with the handles touching the bulk food items."
+      },
+      {
+        "category": "Single-Service",
+        "observation": "Observed single-service articles that were unclean. Condition of the Article: observed cardboard and foam used on shelving to store clean service articles and packaged food items. PAPA FELIPES - 9800 MENAUL BLVD NE \u2013 Closure Reinspection Required PAPA FELIPES - 9800 MENAUL BLVD NE Food Establishment Class C Date: 12/08/2026 - #: RT-FOODEST-114020-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed food-contact surface of cooking equipment and pans with encrusted grease deposits or of soil residues. Food contact surface type: Can opener, ice machine Location: Back Prep Condition of the Location: Can opener was coated in old food"
+      },
+      {
+        "category": "Maintenance and Operation",
+        "observation": "Observed soiled or dirty warewashing machine. Location: Dish machine Condition: buildup of soil and plastic wrap"
+      },
+      {
+        "category": "Date Marking and Disposition",
+        "observation": "Observed ready-to-eat time and temperature controlled for safety food prepared and held within the establishment with no date marking indicators. Location: Walk-in Food Items: Multiple items, green chile, cheese, lettuce, casserole Expiration Dates: None"
+      },
+      {
+        "category": "Surface Condition",
+        "observation": "Observed nonfood contact surface that was not smooth. The surface was located pot and pan storage The surface was made out of Untreated wood The condition of the surface was splintered"
+      },
+      {
+        "category": "Testing Devices",
+        "observation": "Observed food temperature measuring devices were Expired"
+      },
+      {
+        "category": "Designated Areas",
+        "observation": ""
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": "Observed the following areas of the facility in disrepair. Observed Walls in kitchen in disrepair by Stainless steel pulling away from wall"
+      },
+      {
+        "category": "Records",
+        "observation": "Observed that the food establishment does not have temperature logs available for TCS foods items. Food Items: All food Activity of the Food: Stored, cold holding, hot holding PAPA FELIPES - 9800 MENAUL BLVD NE Food Establishment Class B Date: 12/08/2026 - #: RT-FOODEST-114081-2026 - Inspection Result: Approved"
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed chlorine solution utilized to sanitize food contact surfaces failing to meet parameters to adequately achieve sanitization. Location: Bar sink Concentration: 0 PPM Temperature: 75"
+      },
+      {
+        "category": "Miscellaneous",
+        "observation": ""
+      },
+      {
+        "category": "Operation and Maintenance",
+        "observation": "Observed handwashing sink used for purposes other than handwashing. Location: bar sink Manner: cleaning items and sanitizer bucket POKI POKI CEVICHERIA - 3517 WYOMING BLVD NE, B - Unsatisfactory Re-Inspection required POKI POKI CEVICHERIA - 3517 WYOMING BLVD NE, B Food Establishment Class C Date: 12/09/2026 - #: CAC-Food-114585-2026 - Inspection Result: Conditional Approved - Time/Temperature Control for Safety Food, Cold Holding PIC corrected by replacing plastic containers with stainless steel and lidding food items. - Manual and Mechanical Warewashing Equipment, Chemical Sanitization Temperature, pH, Concentration and Hardness PIC corrected by remixing quat sanitizer was at 300 parts per million and at 86 \u00b0F POKI POKI CEVICHERIA - 3517 WYOMING BLVD NE, B Food Establishment Class C Date: 12/09/2026 - #: COM-FOODES-113423-2026 - Inspection Result: Unsatisfactory Re-Inspection required"
+      },
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Time as Public Health Control",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "PAPA FELIPES",
+    "address": "9800 MENAUL BLVD NE",
+    "date": "2026-12-08",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "POKI POKI CEVICHERIA",
+    "address": "3517 WYOMING BLVD NE, B",
+    "date": "2026-12-09",
+    "outcome": "conditional",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "POKI POKI CEVICHERIA",
+    "address": "3517 WYOMING BLVD NE, B",
+    "date": "2026-12-09",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "PRECIOUS MOMENTS CHILDCARE",
+    "address": "9555 OSUNA NE",
+    "date": "2026-12-09",
+    "outcome": "approved",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Hot & Cold-Water Availability & Pressure",
+        "observation": "Observed facility with insufficient hot water. Location: Three compartment sink and automatic dish machine Manner: Hot water was unable to reach a minimal of 110 \u00b0F. Temperature reading 107\u00b0F. PRECIOUS MOMENTS CHILDCARE - 9555 OSUNA NE Food Establishment Class B Date: 12/07/2026 - #: CAC-Food-113586-2026 - Inspection Result: Unsatisfactory Re-Inspection required - Manual and Mechanical Warewashing Equipment, Chemical Sanitization- Temperature, pH, Concentration and Hardness PIC corrected on site by removing chemical spray bottle from kitchen and replacing with food contact surface chlorine sanitizer spray bottle. - Equipment, Food-Contact Surfaces and Utensils - Clean to Sight and Touch PIC corrected by removing sticker residue washing rinsing and sanitizing bowls and cutting boards. Cheese grater was tossed out. - Handwashing Cleanser, Availability PIC added hand washing soap to hand washing sink. - Temperature Measuring Devices, Ambient Air and Water-Accuracy Place ambient air thermometer in the warmest area inside cooler. PRECIOUS MOMENTS CHILDCARE - 9555 OSUNA NE Food Establishment Class B Date: 12/07/2026 - #: RT-FOODEST-111173-2026 - Inspection Result: Closure Re-Inspection Required"
+      },
+      {
+        "category": "Equipment, Food Contact Surfaces, and Utensils Clean",
+        "observation": "Observed chemical sanitizer concentration exceeding the maximum level permitted. Type of Sanitizer: Chlorine sanitizer Location: Spray bottle Concentration: Above 200 parts per million. Chlorine sanitizer bottle states 1,000% / 5,000% ppm Observed utensil food-contact surface with the buildup of soil residues. Utensil Type: Cheese grater and multiple cutting boards Location: Cutting board storage stand and inside kitchen drawer, Bowls inside three compartment sink Condition of the Location: Cheese grater with rust or debris buildup. Cutting board and bowls stored away with sticker labels."
+      },
+      {
+        "category": "Training Records",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "PRECIOUS MOMENTS CHILDCARE",
+    "address": "9555 OSUNA NE",
+    "date": "2026-12-07",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "PRECIOUS MOMENTS CHILDCARE",
+    "address": "9555 OSUNA NE",
+    "date": "2026-12-07",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  },
+  {
+    "name": "SKARSGARD FARMS",
+    "address": "301 STANFORD DR SE",
+    "date": "2026-12-11",
+    "outcome": "failed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": [
+      {
+        "category": "Result of a Complaint",
+        "observation": ""
+      },
+      {
+        "category": "Imminent Health Hazard",
+        "observation": ""
+      },
+      {
+        "category": "Knowledgeable",
+        "observation": "Observed that the person in charge was unable to demonstrate knowledge of foodborne disease prevention and other requirements of the Food Code and local ordinances. Knowledge Tested: Facility had numerous priority, and priority foundation violations. Additionally, PIC failed to prevent an imminent health hazard, by failing to adequately prevent a rodent infestation from occurring inside the facility."
+      },
+      {
+        "category": "Food Identification, Safe, Unadulterated and Honestly Presented",
+        "observation": "Observed food that is not readily and unmistakably recognized removed from original packaging without proper labeling or identification. Working Container of Food: Repackaged foods in single use containers Location: Reach in coolers, walk in coolers and dry storage areas"
+      },
+      {
+        "category": "Training Records",
+        "observation": "Observed that the food establishment does not have a certified food protection manager on staff."
+      },
+      {
+        "category": "Maintenance",
+        "observation": "Observed items on the premises of the food establishment that is no longer used or is non-functional. Location: All throughout facility and outdoor area. Items list: Tools, kitchen equipment, cardboard packaging, pellets, storage containers, mushrooms, shelving, crates, tanks and wrapping. Condition of the items: Broken, non-functional, dirty"
+      },
+      {
+        "category": "Physical Facilities, Construction and Repair",
+        "observation": ""
+      }
+    ]
+  },
+  {
+    "name": "SKARSGARD FARMS",
+    "address": "301 STANFORD DR SE",
+    "date": "2026-12-09",
+    "outcome": "closed",
+    "operational_status": "Open",
+    "city": "Albuquerque",
+    "county": "Bernalillo",
+    "violations": []
+  }
+]
