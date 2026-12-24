@@ -47,6 +47,13 @@ def main() -> None:
 
     site_dir = args.site_dir
     index = read(site_dir / "index.html")
+    for page in (index, read(site_dir / "scoring.html")):
+        require(
+            page.count("data-appearance-toggle") == 1
+            and 'data-appearance-key="theme" data-appearance-theme' in page.split("</head>")[0]
+            and "$store.theme" not in page,
+            "Expected one system-aware dark mode button and the shared theme controller",
+        )
     stylesheet_path = fingerprinted_asset(site_dir, "assets/main.*.css")
     app_script_path = fingerprinted_asset(site_dir, "assets/js/app.*.js")
     theme_script_path = fingerprinted_asset(site_dir, "assets/js/theme.*.js")
@@ -78,8 +85,9 @@ def main() -> None:
 
     require(ALPINE_URL in index, "Generated homepage does not pin Alpine.js")
     require(ALPINE_INTEGRITY in index, "Generated homepage lacks Alpine.js SRI")
+    scripts = re.findall(r"<script\b[^>]*\bsrc=[^>]*>", index)
     require(
-        index.count('data-cfasync="false"') >= 4,
+        len(scripts) >= 3 and all('data-cfasync="false"' in tag for tag in scripts),
         "Critical scripts are not opted out of Cloudflare Rocket Loader",
     )
     require(
