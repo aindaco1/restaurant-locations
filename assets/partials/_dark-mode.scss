@@ -1,4 +1,9 @@
-// Dark Mode Overrides
+// The logo artwork is white on transparent.
+:root:not([data-theme="dark"]) {
+  .header__logo, .footer__logo {
+    filter: invert(1);
+  }
+}
 
 [data-theme="dark"] {
   // Background and surfaces
@@ -154,12 +159,6 @@
         background-color: #333333;
       }
     }
-  }
-
-  // Theme toggle
-  .theme-toggle {
-    background: #1a1a1a;
-    border-color: #333333;
   }
 
   // Export menu

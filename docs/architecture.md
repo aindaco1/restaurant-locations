@@ -11,7 +11,7 @@ The implemented source is City of Albuquerque inspection-report PDFs. The other 
 | [index.html](../index.html), [_layouts/](../_layouts/), [_includes/](../_includes/) | Jekyll page shell and reusable markup |
 | [assets/main.scss](../assets/main.scss), [assets/partials/](../assets/partials/) | Styles and design tokens |
 | [assets/js/app.js](../assets/js/app.js) | Shared Alpine data store, filtering, grouping, sorting, writeups, and exports |
-| [assets/js/theme.js](../assets/js/theme.js) | Persistent theme preference; dark by default |
+| [assets/js/theme.js](../assets/js/theme.js) | Platform dark mode button. The theme follows the device until a manual choice. Returning to the device theme clears the existing `theme` preference. |
 | [scripts/scrape_abq.py](../scripts/scrape_abq.py) | PDF discovery, parsing, and raw weekly output |
 | [scripts/normalize.py](../scripts/normalize.py) | Pydantic models, normalization, and inspection scores |
 | [scripts/build_dataset.py](../scripts/build_dataset.py), [scripts/archive.py](../scripts/archive.py) | Stable identity, archive merge, snapshots, and manifest |
@@ -77,6 +77,8 @@ Alpine initialization is idempotent. The browser requests the manifest with `cac
 Production optimization retains the complete JSON array at `data/violations_latest.json` and generates `data/violations_browser.v3.json`. The `observations-prefixes-v3` transport retains the v2 establishment and observation tables, encoding sorted observation text as `[sharedPrefixLength, remainingText]` relative to the previous observation. Prefix lengths count Unicode code points in both Python and JavaScript. Both decoders reject malformed prefixes and invalid references and restore independent establishment objects before filtering, grouping, and export. Record order, missing fields, addresses, and all other values are preserved. Legacy arrays and the v1/v2 transports still decode. No inspection is removed or rescored. The November 8 archive's 985 records compress to 136,671 bytes, below the then-current 140,000-byte gzip budget.
 
 Only the generated manifest gains `datasets.latest.browser_url`. The browser prefers that URL, keeps the same manifest hash in `?v=`, and still accepts the ordinary array for local previews, older manifests, or a failed manifest request. The public array URL and logical dataset hash remain unchanged. Build validation compares the entire decoded browser file with the public array and its manifest hash, and applies the 180,000-byte gzip budget to the browser download. Change the format identifier and filename version together if the transport contract changes; immutable caches use the logical data hash rather than an encoding hash.
+
+The appearance script and [_theme-toggle.scss](../assets/partials/_theme-toggle.scss) are exact copies from Dust Wave Platform 0.84.0. Refresh both with `sh scripts/sync-appearance.sh` after reviewing the pinned commit in a sibling Platform checkout. This keeps Pages builds independent of other repositories.
 
 The optimizer also fingerprints the stylesheet, app/theme scripts, logo, and favicon with 12-character content hashes. Generated HTML/XML references are updated, and the CSS source map is removed. Source JSON and asset filenames remain readable and stable. Cloudflare rule management and deployment verification are described in [operations](operations.md).
 

@@ -22,7 +22,7 @@ $color--black: #000000;
 
 // Text colors (WCAG AA compliant)
 $text--default: $color--default;
-$text--muted: lighten($color--default, 30%);
+$text--muted: lighten($color--default, 20%);
 $text--inverse: $color--white;
 
 // ===== Typography (dust-wave-shop) =====
