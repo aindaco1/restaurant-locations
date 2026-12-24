@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T08:25:16.254498",
-  "dataset_version": "4a2e36d4",
-  "total_records": 1089,
+  "generated_at": "2026-12-24T04:33:35.512629",
+  "dataset_version": "653ce712",
+  "total_records": 1113,
   "cities": {
-    "Albuquerque": 1089
+    "Albuquerque": 1113
   },
   "severity_breakdown": {
-    "high": 204,
-    "medium": 533,
-    "low": 352
+    "high": 206,
+    "medium": 548,
+    "low": 359
   },
   "datasets": {
     "latest": {
       "url": "/data/violations_latest.json",
-      "hash": "4a2e36d4",
-      "records": 1089
+      "hash": "653ce712",
+      "records": 1113
     }
   }
 }
